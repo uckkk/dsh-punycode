@@ -1,0 +1,3 @@
+- insert:
+    - id: punycode
+      name: 'dsh-punycode'
